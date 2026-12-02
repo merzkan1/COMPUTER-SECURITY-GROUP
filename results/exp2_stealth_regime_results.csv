@@ -1,0 +1,13 @@
+experiment,modality,model,eval_regime,precision,recall_tpr,f1_binary,f1_macro,fpr,fnr,roc_auc,pr_auc,latency_ms_per_1k,tp,fp,tn,fn
+Exp-2,Stateless (12-D),Random Forest,Heavy (Held-Out),0.7134,0.9988,0.8323,0.7872,0.4093,0.0012,0.7946,0.7131,2.1455,72155,28982,41830,86
+Exp-2,Stateless (12-D),Random Forest,Light (Low-and-Slow),0.6394,0.9995,0.7799,0.7686,0.3904,0.0005,0.8048,0.6395,2.4602,41464,23383,36508,19
+Exp-2,Stateless (12-D),XGBoost,Heavy (Held-Out),0.7135,0.9989,0.8324,0.7873,0.4093,0.0011,0.7947,0.7132,0.563,72165,28983,41829,76
+Exp-2,Stateless (12-D),XGBoost,Light (Low-and-Slow),0.6394,0.9995,0.7799,0.7686,0.3904,0.0005,0.8049,0.6396,0.608,41462,23383,36508,21
+Exp-2,Stateless (12-D),Isolation Forest (1% FPR),Heavy (Held-Out),0.7144,0.0092,0.0181,0.3404,0.0037,0.9908,0.5643,0.5587,6.8321,663,265,70547,71578
+Exp-2,Stateless (12-D),Isolation Forest (1% FPR),Light (Low-and-Slow),0.6288,0.0094,0.0184,0.3806,0.0038,0.9906,0.5606,0.4619,9.146,388,229,59662,41095
+Exp-2,Stateful (26-D),Random Forest,Heavy (Held-Out),0.7252,0.9935,0.8384,0.8325,0.2921,0.0065,0.8654,0.7492,2.482,20343,7707,18675,134
+Exp-2,Stateful (26-D),Random Forest,Light (Low-and-Slow),0.6087,0.9717,0.7486,0.7881,0.2849,0.0283,0.8481,0.5974,3.1662,10004,6430,16138,291
+Exp-2,Stateful (26-D),XGBoost,Heavy (Held-Out),0.7234,0.9936,0.8372,0.831,0.2949,0.0064,0.866,0.751,0.7183,20346,7779,18603,131
+Exp-2,Stateful (26-D),XGBoost,Light (Low-and-Slow),0.6074,0.9738,0.7482,0.7874,0.2871,0.0262,0.848,0.5973,0.6872,10025,6479,16089,270
+Exp-2,Stateful (26-D),Isolation Forest (1% FPR),Heavy (Held-Out),0.5398,0.0179,0.0346,0.3766,0.0118,0.9821,0.4526,0.4251,7.4356,366,312,26070,20111
+Exp-2,Stateful (26-D),Isolation Forest (1% FPR),Light (Low-and-Slow),0.5008,0.0314,0.059,0.4356,0.0143,0.9686,0.4917,0.3429,13.1719,323,322,22246,9972

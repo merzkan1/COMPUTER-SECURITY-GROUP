@@ -1,0 +1,49 @@
+modality,model,regime,payload_type,n_samples,recall_tpr,fnr
+Stateless (12-D),Random Forest,Light,audio,17418,0.9996,0.0004
+Stateless (12-D),Random Forest,Light,compressed,10041,0.9996,0.0004
+Stateless (12-D),Random Forest,Light,exe,6250,0.9992,0.0008
+Stateless (12-D),Random Forest,Light,image,324,1.0,0.0
+Stateless (12-D),Random Forest,Light,text,3279,0.9994,0.0006
+Stateless (12-D),Random Forest,Light,video,4171,0.9998,0.0002
+Stateless (12-D),Random Forest,Heavy,video,37812,0.9986,0.0014
+Stateless (12-D),Random Forest,Heavy,exe,34429,0.999,0.001
+Stateless (12-D),XGBoost,Light,audio,17418,0.9995,0.0005
+Stateless (12-D),XGBoost,Light,compressed,10041,0.9995,0.0005
+Stateless (12-D),XGBoost,Light,exe,6250,0.9992,0.0008
+Stateless (12-D),XGBoost,Light,image,324,1.0,0.0
+Stateless (12-D),XGBoost,Light,text,3279,0.9994,0.0006
+Stateless (12-D),XGBoost,Light,video,4171,0.9998,0.0002
+Stateless (12-D),XGBoost,Heavy,video,37812,0.9987,0.0013
+Stateless (12-D),XGBoost,Heavy,exe,34429,0.9992,0.0008
+Stateless (12-D),Isolation Forest (1% FPR),Light,audio,17418,0.0093,0.9907
+Stateless (12-D),Isolation Forest (1% FPR),Light,compressed,10041,0.0087,0.9913
+Stateless (12-D),Isolation Forest (1% FPR),Light,exe,6250,0.0086,0.9914
+Stateless (12-D),Isolation Forest (1% FPR),Light,image,324,0.0309,0.9691
+Stateless (12-D),Isolation Forest (1% FPR),Light,text,3279,0.0119,0.9881
+Stateless (12-D),Isolation Forest (1% FPR),Light,video,4171,0.0086,0.9914
+Stateless (12-D),Isolation Forest (1% FPR),Heavy,video,37812,0.0092,0.9908
+Stateless (12-D),Isolation Forest (1% FPR),Heavy,exe,34429,0.0091,0.9909
+Stateful (26-D),Random Forest,Light,audio,4046,0.9609,0.0391
+Stateful (26-D),Random Forest,Light,compressed,2704,0.9778,0.0222
+Stateful (26-D),Random Forest,Light,exe,1636,0.978,0.022
+Stateful (26-D),Random Forest,Light,image,143,0.979,0.021
+Stateful (26-D),Random Forest,Light,text,721,0.9736,0.0264
+Stateful (26-D),Random Forest,Light,video,1045,0.9856,0.0144
+Stateful (26-D),Random Forest,Heavy,video,10697,0.994,0.006
+Stateful (26-D),Random Forest,Heavy,exe,9780,0.9928,0.0072
+Stateful (26-D),XGBoost,Light,audio,4046,0.9652,0.0348
+Stateful (26-D),XGBoost,Light,compressed,2704,0.9771,0.0229
+Stateful (26-D),XGBoost,Light,exe,1636,0.9792,0.0208
+Stateful (26-D),XGBoost,Light,image,143,0.993,0.007
+Stateful (26-D),XGBoost,Light,text,721,0.9778,0.0222
+Stateful (26-D),XGBoost,Light,video,1045,0.9847,0.0153
+Stateful (26-D),XGBoost,Heavy,video,10697,0.9946,0.0054
+Stateful (26-D),XGBoost,Heavy,exe,9780,0.9925,0.0075
+Stateful (26-D),Isolation Forest (1% FPR),Light,audio,4046,0.0341,0.9659
+Stateful (26-D),Isolation Forest (1% FPR),Light,compressed,2704,0.03,0.97
+Stateful (26-D),Isolation Forest (1% FPR),Light,exe,1636,0.0312,0.9688
+Stateful (26-D),Isolation Forest (1% FPR),Light,image,143,0.042,0.958
+Stateful (26-D),Isolation Forest (1% FPR),Light,text,721,0.0305,0.9695
+Stateful (26-D),Isolation Forest (1% FPR),Light,video,1045,0.0239,0.9761
+Stateful (26-D),Isolation Forest (1% FPR),Heavy,video,10697,0.0175,0.9825
+Stateful (26-D),Isolation Forest (1% FPR),Heavy,exe,9780,0.0183,0.9817

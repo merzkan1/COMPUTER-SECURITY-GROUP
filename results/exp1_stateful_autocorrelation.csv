@@ -1,0 +1,10 @@
+feature,mean_lag1_autocorr,mean_lag5_autocorr
+A_frequency,0.0043,0.0143
+TXT_frequency,-0.0002,-0.0002
+NULL_frequency,0.0,0.0
+CNAME_frequency,0.0,0.0
+rr_count,-0.0155,0.0082
+rr_name_entropy,0.0048,-0.0016
+rr_name_length,-0.0209,-0.0066
+ttl_mean,-0.014,-0.0027
+ttl_variance,-0.0056,0.0029

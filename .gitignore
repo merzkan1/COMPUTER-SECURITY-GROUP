@@ -1,0 +1,32 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Large processed datasets & raw captures
+data_processed/
+*.parquet
+*.pcap
+*.pcapng
+*.zip
+
+# Duplicate teammate transfer folder & assignment prompt / Word drafts
+PERSON_1/
+PERSON_1.zip
+CS_HW5.pdf
+*.docx
+~$*.docx
+*.tmp
+
+# Synthetic mock test outputs (keep only real experiment results in results/)
+results/*_mock.*
+
+# OS / IDE artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

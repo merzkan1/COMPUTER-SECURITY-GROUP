@@ -1,0 +1,7 @@
+paradigm,model,precision,recall_tpr,f1_binary,fpr,wildcard_fpr,roc_auc,pr_auc,latency_ms_per_1k
+Supervised,Random Forest (1% FPR),0.9588,0.9998,0.9786,0.006,0.0145,0.9999,0.9998,1.6565
+Supervised,Random Forest (Default 0.5),0.9997,0.9411,0.9614,0.0,0.0001,0.9999,0.9998,1.6565
+Supervised,XGBoost (1% FPR),0.9651,0.9998,0.9818,0.0047,0.0119,1.0,0.9994,0.6303
+Supervised,XGBoost (Default 0.5),0.9979,0.9333,0.9529,0.0002,0.0008,1.0,0.9994,0.6303
+Unsupervised,Isolation Forest (1% FPR),0.5377,0.6479,0.5548,0.0579,0.2079,0.956,0.7085,11.9189
+Unsupervised,LOF (1% FPR),0.0744,0.0098,0.0171,0.011,0.0001,0.9147,0.483,43.4484

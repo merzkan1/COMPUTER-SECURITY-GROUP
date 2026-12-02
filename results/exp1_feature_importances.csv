@@ -1,0 +1,77 @@
+modality,model,feature,importance
+Stateless (12-D),Random Forest,FQDN_count,0.20587
+Stateless (12-D),Random Forest,subdomain_length,0.10556
+Stateless (12-D),Random Forest,upper,0.01847
+Stateless (12-D),Random Forest,lower,0.04003
+Stateless (12-D),Random Forest,numeric,0.0767
+Stateless (12-D),Random Forest,entropy,0.0045
+Stateless (12-D),Random Forest,special,0.16521
+Stateless (12-D),Random Forest,labels,0.078
+Stateless (12-D),Random Forest,labels_max,0.00976
+Stateless (12-D),Random Forest,labels_average,0.03457
+Stateless (12-D),Random Forest,longest_word_len,0.24432
+Stateless (12-D),Random Forest,len,0.01701
+Stateless (12-D),XGBoost,FQDN_count,0.18499
+Stateless (12-D),XGBoost,subdomain_length,0.02974
+Stateless (12-D),XGBoost,upper,0.03369
+Stateless (12-D),XGBoost,lower,0.01593
+Stateless (12-D),XGBoost,numeric,0.00047
+Stateless (12-D),XGBoost,entropy,0.00131
+Stateless (12-D),XGBoost,special,0.03136
+Stateless (12-D),XGBoost,labels,0.0672
+Stateless (12-D),XGBoost,labels_max,0.00636
+Stateless (12-D),XGBoost,labels_average,0.00392
+Stateless (12-D),XGBoost,longest_word_len,0.61367
+Stateless (12-D),XGBoost,len,0.01137
+Stateful (26-D),Random Forest,A_frequency,0.26944
+Stateful (26-D),Random Forest,NS_frequency,0.0
+Stateful (26-D),Random Forest,CNAME_frequency,0.0
+Stateful (26-D),Random Forest,SOA_frequency,0.0
+Stateful (26-D),Random Forest,NULL_frequency,0.0
+Stateful (26-D),Random Forest,PTR_frequency,0.15937
+Stateful (26-D),Random Forest,HINFO_frequency,0.0
+Stateful (26-D),Random Forest,MX_frequency,0.0
+Stateful (26-D),Random Forest,TXT_frequency,1e-05
+Stateful (26-D),Random Forest,AAAA_frequency,1e-05
+Stateful (26-D),Random Forest,SRV_frequency,0.0
+Stateful (26-D),Random Forest,OPT_frequency,0.0
+Stateful (26-D),Random Forest,rr_type,0.01361
+Stateful (26-D),Random Forest,rr_count,0.02837
+Stateful (26-D),Random Forest,rr_name_entropy,0.12383
+Stateful (26-D),Random Forest,rr_name_length,0.11802
+Stateful (26-D),Random Forest,distinct_ns,0.02273
+Stateful (26-D),Random Forest,distinct_ip,0.0
+Stateful (26-D),Random Forest,unique_country,0.01244
+Stateful (26-D),Random Forest,unique_asn,0.00819
+Stateful (26-D),Random Forest,distinct_domains,0.01712
+Stateful (26-D),Random Forest,reverse_dns,0.00217
+Stateful (26-D),Random Forest,a_records,0.0
+Stateful (26-D),Random Forest,unique_ttl,0.01321
+Stateful (26-D),Random Forest,ttl_mean,0.18932
+Stateful (26-D),Random Forest,ttl_variance,0.02217
+Stateful (26-D),XGBoost,A_frequency,0.47204
+Stateful (26-D),XGBoost,NS_frequency,0.0
+Stateful (26-D),XGBoost,CNAME_frequency,0.0
+Stateful (26-D),XGBoost,SOA_frequency,0.0
+Stateful (26-D),XGBoost,NULL_frequency,0.0
+Stateful (26-D),XGBoost,PTR_frequency,0.0229
+Stateful (26-D),XGBoost,HINFO_frequency,0.0
+Stateful (26-D),XGBoost,MX_frequency,0.0
+Stateful (26-D),XGBoost,TXT_frequency,2e-05
+Stateful (26-D),XGBoost,AAAA_frequency,0.0
+Stateful (26-D),XGBoost,SRV_frequency,0.0
+Stateful (26-D),XGBoost,OPT_frequency,0.0
+Stateful (26-D),XGBoost,rr_type,0.04637
+Stateful (26-D),XGBoost,rr_count,0.00227
+Stateful (26-D),XGBoost,rr_name_entropy,0.00565
+Stateful (26-D),XGBoost,rr_name_length,0.00688
+Stateful (26-D),XGBoost,distinct_ns,0.00997
+Stateful (26-D),XGBoost,distinct_ip,0.0
+Stateful (26-D),XGBoost,unique_country,0.01493
+Stateful (26-D),XGBoost,unique_asn,0.01469
+Stateful (26-D),XGBoost,distinct_domains,0.00624
+Stateful (26-D),XGBoost,reverse_dns,0.00094
+Stateful (26-D),XGBoost,a_records,0.0
+Stateful (26-D),XGBoost,unique_ttl,0.00147
+Stateful (26-D),XGBoost,ttl_mean,0.39175
+Stateful (26-D),XGBoost,ttl_variance,0.00388
