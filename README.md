@@ -1,6 +1,5 @@
-# Machine Learning-Based DNS Tunneling and C2 Communication Detection
+# Machine Learning-Based DNS Tunneling and C2 Communication Detection: A Leakage-Aware and Cross-Tool Generalization Study
 
-**A Leakage-Aware and Cross-Tool Generalization Study**  
 Department of Computer Engineering, Eskişehir Osmangazi University (ESOGU) — Computer Security (Group 11)
 
 ---
